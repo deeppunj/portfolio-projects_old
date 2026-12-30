@@ -1,55 +1,12 @@
-# Portfolio Projects Repository
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+# Earlier projects
 
-Welcome to this portfolio projects repository. This repository showcases a diverse range of hands-on data science, machine learning, and data visualization projects.
+Practice projects from the time I started with data analysis. For current work, see my [profile](https://github.com/deeppunj) or [punjdeep.com](https://punjdeep.com).
 
----
+| Folder | What is in it |
+|---|---|
+| [GoodReads_Webscraping_Streamlit](Data-Science-Projects/GoodReads_Webscraping_Streamlit) | Collects ten years of yearly top-book lists from Goodreads and shows them in a Streamlit app |
+| [ML-Projects-UdemyBased](MachineLearningProjects/ML-Projects-UdemyBased) | Two classifiers from a Udemy course: breast cancer and banknote authentication |
+| [MakeoverMonday](Tableau-projects/MakeoverMonday-projects) and [WorkoutWednesday](Tableau-projects/WorkoutWednesday-projects) | Tableau charts for two weekly community challenges |
+| [Udemy-based](Tableau-projects/Udemy-based) | Tableau dashboards from a course |
 
-## 🛠 Tech Stack & Ecosystem
-
-* **Primary Language:** Python (Jupyter Notebooks)
-* **Data Science & Web Scraping:** Goodreads Web Scraping, Streamlit Interactive Dashboards
-* **Machine Learning:** ML Projects covering predictive modeling, algorithms, and evaluation
-* **Data Visualization:** Tableau Business Intelligence Dashboards
-
----
-
-## 📁 Repository Structure
-
-### 📊 1. Data Science & Web Scraping
-* **Overview:** Features a web scraper for Goodreads book data and an interactive **Streamlit** dashboard with dynamic user sliders and customized data visualization logic.
-
-### 🤖 2. Machine Learning Projects
-* **Overview:** A collection of hands-on machine learning projects focusing on data cleaning, feature engineering, classification, regression, and model performance tuning.
-
-### 📈 3. Tableau Visualizations
-* **Overview:** Interactive visual dashboards and business intelligence analytics built using Tableau.
-
----
-
-## 🚀 Getting Started
-
-1. **Clone the Repository:**
-   
-
-2. **Explore Projects:**
-   Navigate to any subfolder to inspect dedicated code, scripts, and Jupyter Notebooks:
-   * For Streamlit apps: Run  within the project directory.
-   * For Machine Learning & Analysis: Open  notebooks via Jupyter Lab or VS Code.
-
----
-
-## 📜 License
-
-This project is licensed under the open-source license detailed in the  file.
-
----
-
-## 👨‍💻 Author
-
-**Deep Punj**
-* GitHub: [@deeppunj](https://github.com/deeppunj)
-* Repository: [portfolio-projects_old](https://github.com/deeppunj/portfolio-projects_old)
+The Tableau dashboards are also on [Tableau Public](https://public.tableau.com/app/profile/deep.punj).
